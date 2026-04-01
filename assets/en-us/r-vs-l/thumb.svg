@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="180" viewBox="0 0 320 180">
+  <rect width="320" height="180" rx="18" fill="#fffaf1"/>
+  <text x="26" y="54" font-family="Georgia, serif" font-size="26" fill="#111">R / L</text>
+  <path d="M36 118 Q 94 64 152 86" fill="none" stroke="#d97706" stroke-width="10" stroke-linecap="round"/>
+  <path d="M170 118 Q 220 78 252 64" fill="none" stroke="#0f766e" stroke-width="10" stroke-linecap="round"/>
+</svg>

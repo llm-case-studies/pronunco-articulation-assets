@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "title": "PronunCo Articulation Assets",
+  "provider": "github",
+  "defaultBranch": "main",
+  "visibility": "public",
+  "defaultPath": "manifests/assets.index.json",
+  "maintainers": [
+    {
+      "name": "PronunCo",
+      "role": "owner"
+    },
+    {
+      "name": "llm-case-studies",
+      "role": "bootstrap-host"
+    }
+  ],
+  "paths": [
+    {
+      "id": "assets-index",
+      "title": "Asset Index",
+      "path": "manifests/assets.index.json",
+      "kind": "asset-index"
+    },
+    {
+      "id": "contributors-index",
+      "title": "Contributor Index",
+      "path": "manifests/contributors.index.json",
+      "kind": "contributor-index"
+    },
+    {
+      "id": "paper-workflow",
+      "title": "Paper To Repo Workflow",
+      "path": "notes/workflow/PAPER_TO_REPO_WORKFLOW.md",
+      "kind": "workflow-note"
+    }
+  ]
+}

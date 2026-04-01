@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "contributors": [
+    {
+      "id": "pronunco-core",
+      "displayName": "PronunCo Core",
+      "role": "owner",
+      "creditLine": "PronunCo original asset",
+      "agreementOnFile": true,
+      "agreementDate": "2026-03-31",
+      "notes": "Bootstrap contributor record for first-party original assets."
+    },
+    {
+      "id": "teacher-template",
+      "displayName": "Teacher / Artist Name",
+      "role": "artist",
+      "creditLine": "Artwork by Teacher / Artist Name for PronunCo",
+      "agreementOnFile": false,
+      "agreementDate": null,
+      "notes": "Template record for future contributors."
+    }
+  ]
+}

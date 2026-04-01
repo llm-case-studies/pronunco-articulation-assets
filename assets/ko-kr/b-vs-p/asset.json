@@ -1,0 +1,46 @@
+{
+  "id": "ko-kr-b-vs-p-lips-v1",
+  "title": "Korean ㅂ vs ㅍ lips and airflow set",
+  "status": "public",
+  "targetLanguage": "ko-KR",
+  "soundTargets": [
+    "ㅂ",
+    "ㅍ"
+  ],
+  "clinicIds": [
+    "ko-kr-b-vs-p-en-us"
+  ],
+  "viewType": "lips-front",
+  "files": {
+    "primary": "lips-b.svg",
+    "alternate": [
+      "lips-p.svg"
+    ],
+    "thumbnail": "thumb.svg"
+  },
+  "artist": {
+    "displayName": "PronunCo Core",
+    "id": "pronunco-core"
+  },
+  "ownership": {
+    "owner": "PronunCo",
+    "sourceType": "pronunco-original",
+    "licenseToPronunCo": "commercial-display-and-modification"
+  },
+  "provenance": {
+    "createdAt": "2026-03-31",
+    "referenceSources": [
+      "Original PronunCo demo artwork based on internal phonetics notes"
+    ],
+    "notes": "Bootstrap sample set showing a release/aspiration contrast."
+  },
+  "labels": {
+    "anatomy": [
+      "lips",
+      "release",
+      "air burst"
+    ],
+    "teachingFocus": "Keep lip place stable and make the aspiration contrast visible."
+  },
+  "regionPolicy": "global"
+}

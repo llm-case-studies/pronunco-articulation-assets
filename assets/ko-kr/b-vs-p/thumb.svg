@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="180" viewBox="0 0 320 180">
+  <rect width="320" height="180" rx="18" fill="#f8fafc"/>
+  <text x="24" y="54" font-family="Georgia, serif" font-size="26" fill="#111">ㅂ / ㅍ</text>
+  <line x1="36" y1="110" x2="134" y2="110" stroke="#0f766e" stroke-width="10" stroke-linecap="round"/>
+  <line x1="182" y1="110" x2="252" y2="110" stroke="#dc2626" stroke-width="10" stroke-linecap="round"/>
+  <path d="M258 96 L 286 110 L 258 124" fill="none" stroke="#dc2626" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect width="960" height="540" fill="#fffaf1"/>
+  <path d="M120 320 Q 220 150 420 150 Q 620 150 760 260 Q 800 290 840 300" fill="none" stroke="#222" stroke-width="10" stroke-linecap="round"/>
+  <path d="M170 340 Q 280 390 450 390 Q 640 390 790 330" fill="none" stroke="#222" stroke-width="10" stroke-linecap="round"/>
+  <path d="M320 315 Q 420 265 520 245 Q 560 238 615 240" fill="none" stroke="#d97706" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="618" cy="240" r="10" fill="#d97706"/>
+  <text x="80" y="70" font-family="Georgia, serif" font-size="34" fill="#111">English R</text>
+  <text x="80" y="110" font-family="Arial, sans-serif" font-size="20" fill="#555">Tongue stays near the palate without a clear tip contact.</text>
+  <text x="610" y="215" font-family="Arial, sans-serif" font-size="18" fill="#92400e">tongue body / bunch</text>
+</svg>

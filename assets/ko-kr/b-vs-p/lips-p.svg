@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect width="960" height="540" fill="#f8fafc"/>
+  <line x1="180" y1="220" x2="780" y2="220" stroke="#111" stroke-width="12" stroke-linecap="round"/>
+  <line x1="180" y1="248" x2="780" y2="248" stroke="#111" stroke-width="12" stroke-linecap="round"/>
+  <path d="M470 234 L 560 234" stroke="#dc2626" stroke-width="12" stroke-linecap="round"/>
+  <path d="M572 210 L 620 234 L 572 258" fill="none" stroke="#dc2626" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="90" y="84" font-family="Georgia, serif" font-size="34" fill="#111">Korean ㅍ</text>
+  <text x="90" y="124" font-family="Arial, sans-serif" font-size="20" fill="#555">Same lip place, but a clearer puff of air after release.</text>
+  <text x="630" y="240" font-family="Arial, sans-serif" font-size="18" fill="#991b1b">aspirated burst</text>
+</svg>

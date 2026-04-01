@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "en-us-r-vs-l-sagittal-v1",
+      "title": "English R vs L sagittal set",
+      "status": "public",
+      "targetLanguage": "en-US",
+      "path": "assets/en-us/r-vs-l/asset.json"
+    },
+    {
+      "id": "ko-kr-b-vs-p-lips-v1",
+      "title": "Korean ㅂ vs ㅍ lips and airflow set",
+      "status": "public",
+      "targetLanguage": "ko-KR",
+      "path": "assets/ko-kr/b-vs-p/asset.json"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "en-us-r-vs-l-sagittal-v1",
+  "title": "English R vs L sagittal set",
+  "status": "public",
+  "targetLanguage": "en-US",
+  "soundTargets": [
+    "r",
+    "l"
+  ],
+  "clinicIds": [
+    "en-us-r-vs-l-ja-jp"
+  ],
+  "viewType": "sagittal",
+  "files": {
+    "primary": "sagittal-r.svg",
+    "alternate": [
+      "sagittal-l.svg",
+      "sagittal-neutral.svg"
+    ],
+    "thumbnail": "thumb.svg"
+  },
+  "artist": {
+    "displayName": "PronunCo Core",
+    "id": "pronunco-core"
+  },
+  "ownership": {
+    "owner": "PronunCo",
+    "sourceType": "pronunco-original",
+    "licenseToPronunCo": "commercial-display-and-modification"
+  },
+  "provenance": {
+    "createdAt": "2026-03-31",
+    "referenceSources": [
+      "Original PronunCo demo artwork based on internal phonetics notes"
+    ],
+    "notes": "Bootstrap sample set for the asset repo structure."
+  },
+  "labels": {
+    "anatomy": [
+      "tongue tip",
+      "alveolar ridge",
+      "palate"
+    ],
+    "teachingFocus": "Contrast clear tongue-tip contact in l with non-contact r shaping."
+  },
+  "regionPolicy": "global"
+}
